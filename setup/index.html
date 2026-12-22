@@ -1,11 +1,11 @@
 <!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Edge Playlists setup</title>
+<title>Edge - Mini Music Player setup</title>
 <style>body{margin:0;background:#0f0f13;color:#e9e9ee;font-family:"Segoe UI",system-ui,sans-serif;line-height:1.55}main{max-width:760px;margin:0 auto;padding:40px 24px 80px}h1{font-size:2rem;margin:0 0 .4em}h2{margin-top:2em;font-size:1.3rem;color:#fff}p,li{color:#c8c8d0}li{margin:.35em 0}code{background:#1d1d24;padding:2px 6px;border-radius:5px;color:#1ed760;word-break:break-all}a{color:#1ed760}</style></head>
 <body><main>
-<h1>Edge Playlists: setup</h1>
-<p>Edge Playlists shows what's playing on the XENEON EDGE, with synced lyrics, and lets you scroll through your Spotify playlists and play them by touch. You need iCUE 5.54 or newer.</p>
+<h1>Edge - Mini Music Player: setup</h1>
+<p>Edge - Mini Music Player shows what's playing on the XENEON EDGE, with synced lyrics, and lets you scroll through your Spotify playlists and play them by touch. You need iCUE 5.54 or newer.</p>
 <h2>Quick start (no Spotify setup)</h2>
-<p>Install the widget (step 2 below) and add it to a slot. It works straight away with whatever Windows is playing (Spotify, a browser, Apple Music and so on): cover, title, play/pause, skip and lyrics. Steps 1 and 3 are only needed for playlist browsing, which also needs Spotify Premium.</p>
+<p>Install the widget (step 2 below) and add it to a slot. It works straight away with whatever Windows is playing (Spotify, a browser, Apple Music and so on): cover, title, play/pause, skip and lyrics beside the cover. Steps 1 and 3 are only needed for playlist browsing, which also needs Spotify Premium.</p>
 <h2>1. Create your Spotify app (once, about five minutes, for playlists)</h2>
 <ol>
 <li>Go to developer.spotify.com/dashboard and sign in with your Spotify account.</li>
@@ -14,12 +14,12 @@
 <li>Tick the box to agree to the terms and click Save.</li>
 <li>Open the app's Settings and copy the Client ID. You don't need the Client Secret.</li>
 </ol>
-<p>Everyone makes their own app like this, so Spotify's five-user limit per app never applies and there's no limit on how many people can use Edge Playlists.</p>
+<p>Everyone makes their own app like this, so Spotify's five-user limit per app never applies and there's no limit on how many people can use the widget.</p>
 <h2>2. Install the widget</h2>
-<p>Install Edge Playlists from the Elgato Marketplace, or double-click the <code>.icuewidget</code> file, or in iCUE open the Widgets panel, click + and pick the file. Approve the network permissions it asks for (Spotify's sign-in, API and image servers, plus lrclib.net for lyrics).</p>
+<p>Install Edge - Mini Music Player from the Elgato Marketplace, or double-click the <code>.icuewidget</code> file, or in iCUE open the Widgets panel, click + and pick the file. Approve the network permissions it asks for (Spotify's sign-in, API and image servers, plus lrclib.net for lyrics).</p>
 <h2>3. Connect</h2>
 <ol>
-<li>Add Edge Playlists to a slot on the Edge and open its settings in iCUE.</li>
+<li>Add Edge - Mini Music Player to a slot on the Edge and open its settings in iCUE.</li>
 <li>Paste your Client ID into Spotify Client ID.</li>
 <li>Tap Connect on the Edge. Your browser opens Spotify; approve access.</li>
 <li>On the page that opens next, click Copy sign-in code.</li>
@@ -27,6 +27,9 @@
 </ol>
 <p>Spotify makes you sign in again every six months. When that happens the widget shows Connect again; repeat steps 3 to 5.</p>
 <h2>Using it</h2>
+<ul>
+<li>Before you connect Spotify, the lyrics sit beside the cover on Medium and larger slots. Tap Spotify playlists above them for the connect steps.</li>
+</ul>
 <ul>
 <li>Tap the microphone on the cover to flip to lyrics (Medium size and up). The current line lights up and the list follows the song. With Spotify connected, tap a line to jump to it. Without Spotify, Windows doesn't say how far into a song you are, so lyrics follow along from the start of the next song; tap a line to sync them sooner.</li>
 </ul>
