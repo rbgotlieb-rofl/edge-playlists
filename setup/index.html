@@ -1,0 +1,55 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edge Playlists setup</title>
+<style>body{margin:0;background:#0f0f13;color:#e9e9ee;font-family:"Segoe UI",system-ui,sans-serif;line-height:1.55}main{max-width:760px;margin:0 auto;padding:40px 24px 80px}h1{font-size:2rem;margin:0 0 .4em}h2{margin-top:2em;font-size:1.3rem;color:#fff}p,li{color:#c8c8d0}li{margin:.35em 0}code{background:#1d1d24;padding:2px 6px;border-radius:5px;color:#1ed760;word-break:break-all}a{color:#1ed760}</style></head>
+<body><main>
+<h1>Edge Playlists: setup</h1>
+<p>Edge Playlists shows what's playing on the XENEON EDGE, with synced lyrics, and lets you scroll through your Spotify playlists and play them by touch. You need iCUE 5.54 or newer.</p>
+<h2>Quick start (no Spotify setup)</h2>
+<p>Install the widget (step 2 below) and add it to a slot. It works straight away with whatever Windows is playing (Spotify, a browser, Apple Music and so on): cover, title, play/pause, skip and lyrics. Steps 1 and 3 are only needed for playlist browsing, which also needs Spotify Premium.</p>
+<h2>1. Create your Spotify app (once, about five minutes, for playlists)</h2>
+<ol>
+<li>Go to developer.spotify.com/dashboard and sign in with your Spotify account.</li>
+<li>Click Create app. Give it any name and description.</li>
+<li>Under Redirect URIs add exactly <code>https://rbgotlieb-rofl.github.io/edge-playlists/callback/</code> and click Add.</li>
+<li>Tick the box to agree to the terms and click Save.</li>
+<li>Open the app's Settings and copy the Client ID. You don't need the Client Secret.</li>
+</ol>
+<p>Everyone makes their own app like this, so Spotify's five-user limit per app never applies and there's no limit on how many people can use Edge Playlists.</p>
+<h2>2. Install the widget</h2>
+<p>Install Edge Playlists from the Elgato Marketplace, or double-click the <code>.icuewidget</code> file, or in iCUE open the Widgets panel, click + and pick the file. Approve the network permissions it asks for (Spotify's sign-in, API and image servers, plus lrclib.net for lyrics).</p>
+<h2>3. Connect</h2>
+<ol>
+<li>Add Edge Playlists to a slot on the Edge and open its settings in iCUE.</li>
+<li>Paste your Client ID into Spotify Client ID.</li>
+<li>Tap Connect on the Edge. Your browser opens Spotify; approve access.</li>
+<li>On the page that opens next, click Copy sign-in code.</li>
+<li>Paste it into Paste the sign-in code here in the widget settings. The widget connects within a second or two.</li>
+</ol>
+<p>Spotify makes you sign in again every six months. When that happens the widget shows Connect again; repeat steps 3 to 5.</p>
+<h2>Using it</h2>
+<ul>
+<li>Tap the microphone on the cover to flip to lyrics (Medium size and up). The current line lights up and the list follows the song. With Spotify connected, tap a line to jump to it. Without Spotify, Windows doesn't say how far into a song you are, so lyrics follow along from the start of the next song; tap a line to sync them sooner.</li>
+</ul>
+<ul>
+<li>Tap the artwork to play or pause, swipe it left or right to skip.</li>
+<li>Drag the progress bar to seek.</li>
+<li>Drag the playlist area up and down to scroll. Tap a playlist's play button to start it straight away, or tap the playlist to see its songs and start from any track.</li>
+<li>On the Small slot the playlist button (bottom right) slides the list over the player.</li>
+<li>Spotify only returns song lists for playlists you own or collaborate on. Others (Discover Weekly, other people's lists) still play and shuffle, they just don't show the track list.</li>
+<li>If nothing is playing anywhere, the widget starts playback on Spotify on your PC, so keep the Spotify app open.</li>
+</ul>
+<h2>Settings</h2>
+<ul>
+<li>Player shows: the cover or the track list of whatever's playing. The button on the artwork switches between them on the Edge.</li>
+<li>Playlist view: covers or list. Default sort: recently played, most played, A to Z, Spotify order or your own playlists first. The chips above the playlists change it on the Edge.</li>
+<li>Liked Songs tile on or off.</li>
+<li>Background: blurred album art, sharp album art, your own image or GIF, a gradient from the artwork colours, or a solid colour. Blur and darken sliders.</li>
+<li>Accent colour from the artwork or your own, text colour, font, and background motion.</li>
+</ul>
+<h2>Recent and most played</h2>
+<p>Spotify doesn't share play counts. The widget reads Spotify's list of your last 50 plays every 15 minutes and keeps its own running tally from that, so Most played gets more accurate the longer it runs. Playlists you haven't played go underneath, A to Z, never by when they were created.</p>
+<h2>The iCUE preview</h2>
+<p>iCUE's preview keeps its own storage, so it can't use the Edge's sign-in. It mirrors what Windows is playing instead. Use Connect preview if you want to browse playlists there too.</p>
+<h2>Layouts</h2>
+<p>All eight slot sizes work. Small shows the player with a slide-over playlist panel. Medium and the vertical slots stack the player above the playlists. Large and Extra Large put the playlists beside the player.</p>
+</main></body></html>
